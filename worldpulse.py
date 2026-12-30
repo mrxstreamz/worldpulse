@@ -83,9 +83,12 @@ def normalize_entry(entry, feed, now):
     if not url or not title:
         return None
     published, basis = article_time(entry, now)
+    description = clean_text(entry.get("summary", ""))
+    if description.casefold() in {"comments", "comment", "read more", "continue reading"}:
+        description = ""
     return {
         "id": hashlib.sha256(url.encode()).hexdigest()[:16],
-        "title": title, "description": clean_text(entry.get("summary", "")),
+        "title": title, "description": description,
         "url": url, "source": feed["name"], "topic": feed["topic"],
         "published_at": published.isoformat(), "date_basis": basis,
     }

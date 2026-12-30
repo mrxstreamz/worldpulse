@@ -25,6 +25,12 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(article["date_basis"], "first_seen")
         self.assertEqual(article["published_at"], NOW.isoformat())
 
+    def test_comment_link_is_not_a_summary(self):
+        article = wp.normalize_entry({"title": "A report", "link": "https://example.org/",
+                                      "summary": "<a href='https://example.org/'>Comments</a>"}, FEED, NOW)
+        self.assertEqual(article["description"], "")
+        self.assertEqual(wp.fallback_story([article], [])["summary"], "Read the original report for details.")
+
     def test_clusters_and_locations(self):
         def article(title, link):
             return wp.normalize_entry({"title": title, "link": link}, FEED, NOW)
