@@ -18,7 +18,7 @@ The map uses country-level coordinates from a local lookup. A headline can menti
 
 1. Python fetches the configured RSS feeds and keeps articles from the last 30 hours.
 2. It removes duplicate URLs, groups similar headlines, and selects up to ten stories across topics.
-3. The local Qwen model summarizes the ten highest-ranked stories when available. An optional OpenAI API key takes precedence and lets the model select and edit up to ten stories from 25 candidates. If neither model is available, or a model fails, the pipeline uses feed headlines and descriptions.
+3. The local DistilBART model helps select source sentences for the ten highest-ranked stories when available. An optional OpenAI API key takes precedence and lets the model select and edit up to ten stories from 25 candidates. If neither model is available, or a model fails, the pipeline uses feed headlines and descriptions.
 4. The pipeline writes a latest edition, a dated archive, and an index for the dashboard. It records selected article IDs in a local state file.
 5. React and Three.js render the static dashboard. GitHub Pages hosts the built site.
 6. The workflow sends the edition to Telegram after a successful deployment and records delivery status.
