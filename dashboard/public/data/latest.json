@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T08:00:00Z",
+  "mode": "headlines",
+  "demo": true,
+  "feed_failures": [],
+  "feeds_total": 9,
+  "stories": [
+    {
+      "id": "sample-1",
+      "headline": "Regional leaders meet to discuss new trade corridors",
+      "summary": "A regional meeting explores proposals for faster cross-border trade. Delegates are expected to share a joint statement after the talks.",
+      "category": "world",
+      "published_at": "2026-12-30T01:00:00Z",
+      "locations": [
+        {
+          "name": "India",
+          "lat": 22.9,
+          "lng": 79.6,
+          "region": "Asia"
+        }
+      ],
+      "sources": [
+        {
+          "id": "sample-source-1",
+          "source": "Sample Wire",
+          "url": "https://example.org/worldpulse/sample-1",
+          "title": "Regional leaders meet to discuss new trade corridors"
+        }
+      ]
+    },
+    {
+      "id": "sample-2",
+      "headline": "Research teams unveil a new robotics collaboration",
+      "summary": "Universities and industry partners announce a joint robotics research program. The project will focus on practical applications in manufacturing.",
+      "category": "technology",
+      "published_at": "2026-12-30T02:00:00Z",
+      "locations": [
+        {
+          "name": "Japan",
+          "lat": 36.2,
+          "lng": 138.3,
+          "region": "Asia"
+        }
+      ],
+      "sources": [
+        {
+          "id": "sample-source-2",
+          "source": "Sample Wire",
+          "url": "https://example.org/worldpulse/sample-2",
+          "title": "Research teams unveil a new robotics collaboration"
+        }
+      ]
+    },
+    {
+      "id": "sample-3",
+      "headline": "Cities outline plans for urban climate resilience",
+      "summary": "A group of cities presents proposals for flood prevention and greener public spaces. The plans are awaiting local funding decisions.",
+      "category": "climate",
+      "published_at": "2026-12-30T03:00:00Z",
+      "locations": [
+        {
+          "name": "Brazil",
+          "lat": -14.2,
+          "lng": -51.9,
+          "region": "South America"
+        }
+      ],
+      "sources": [
+        {
+          "id": "sample-source-3",
+          "source": "Sample Wire",
+          "url": "https://example.org/worldpulse/sample-3",
+          "title": "Cities outline plans for urban climate resilience"
+        }
+      ]
+    },
+    {
+      "id": "sample-4",
+      "headline": "New financing initiative targets small businesses",
+      "summary": "A proposed lending program would help small firms access working capital. Organizers are discussing eligibility and rollout details.",
+      "category": "finance",
+      "published_at": "2026-12-30T04:00:00Z",
+      "locations": [
+        {
+          "name": "Kenya",
+          "lat": 0.1,
+          "lng": 37.9,
+          "region": "Africa"
+        }
+      ],
+      "sources": [
+        {
+          "id": "sample-source-4",
+          "source": "Sample Wire",
+          "url": "https://example.org/worldpulse/sample-4",
+          "title": "New financing initiative targets small businesses"
+        }
+      ]
+    },
+    {
+      "id": "sample-5",
+      "headline": "Observatories share results from a sky survey",
+      "summary": "Researchers release preliminary findings from a joint astronomical survey. Further analysis is planned to confirm the results.",
+      "category": "science",
+      "published_at": "2026-12-30T05:00:00Z",
+      "locations": [
+        {
+          "name": "France",
+          "lat": 46.6,
+          "lng": 2.2,
+          "region": "Europe"
+        }
+      ],
+      "sources": [
+        {
+          "id": "sample-source-5",
+          "source": "Sample Wire",
+          "url": "https://example.org/worldpulse/sample-5",
+          "title": "Observatories share results from a sky survey"
+        }
+      ]
+    },
+    {
+      "id": "sample-6",
+      "headline": "New computing program focuses on efficient AI",
+      "summary": "A research consortium announces work on more energy-efficient computing. Early results are expected in a later research update.",
+      "category": "technology",
+      "published_at": "2026-12-30T06:00:00Z",
+      "locations": [
+        {
+          "name": "United States",
+          "lat": 39.8,
+          "lng": -98.6,
+          "region": "North America"
+        }
+      ],
+      "sources": [
+        {
+          "id": "sample-source-6",
+          "source": "Sample Wire",
+          "url": "https://example.org/worldpulse/sample-6",
+          "title": "New computing program focuses on efficient AI"
+        }
+      ]
+    },
+    {
+      "id": "sample-7",
+      "headline": "Pacific partners discuss regional cooperation",
+      "summary": "Delegations review plans for regional education and infrastructure projects. The next meeting will focus on implementation.",
+      "category": "world",
+      "published_at": "2026-12-30T07:00:00Z",
+      "locations": [
+        {
+          "name": "Australia",
+          "lat": -25.3,
+          "lng": 133.8,
+          "region": "Oceania"
+        }
+      ],
+      "sources": [
+        {
+          "id": "sample-source-7",
+          "source": "Sample Wire",
+          "url": "https://example.org/worldpulse/sample-7",
+          "title": "Pacific partners discuss regional cooperation"
+        }
+      ]
+    },
+    {
+      "id": "sample-8",
+      "headline": "Public health teams publish a prevention study",
+      "summary": "A research team shares findings from a preventive health study. The authors call for further work before drawing broader conclusions.",
+      "category": "health",
+      "published_at": "2026-12-30T08:00:00Z",
+      "locations": [
+        {
+          "name": "United Kingdom",
+          "lat": 55.4,
+          "lng": -3.4,
+          "region": "Europe"
+        }
+      ],
+      "sources": [
+        {
+          "id": "sample-source-8",
+          "source": "Sample Wire",
+          "url": "https://example.org/worldpulse/sample-8",
+          "title": "Public health teams publish a prevention study"
+        }
+      ]
+    }
+  ]
+}

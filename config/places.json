@@ -1,0 +1,23 @@
+[
+  {"name":"United States","aliases":["United States","U.S.","USA","Washington DC","Washington, D.C."],"lat":39.8,"lng":-98.6,"region":"North America"},
+  {"name":"United Kingdom","aliases":["United Kingdom","Britain","British","UK","London"],"lat":55.4,"lng":-3.4,"region":"Europe"},
+  {"name":"France","aliases":["France","French","Paris"],"lat":46.6,"lng":2.2,"region":"Europe"},
+  {"name":"Germany","aliases":["Germany","German","Berlin"],"lat":51.2,"lng":10.4,"region":"Europe"},
+  {"name":"Ukraine","aliases":["Ukraine","Ukrainian","Kyiv"],"lat":49,"lng":31.4,"region":"Europe"},
+  {"name":"India","aliases":["India","Indian","New Delhi","Mumbai"],"lat":22.9,"lng":79.6,"region":"Asia"},
+  {"name":"China","aliases":["China","Chinese","Beijing"],"lat":35.9,"lng":104.2,"region":"Asia"},
+  {"name":"Japan","aliases":["Japan","Japanese","Tokyo"],"lat":36.2,"lng":138.3,"region":"Asia"},
+  {"name":"South Korea","aliases":["South Korea","South Korean","Seoul"],"lat":35.9,"lng":127.8,"region":"Asia"},
+  {"name":"Australia","aliases":["Australia","Australian","Canberra"],"lat":-25.3,"lng":133.8,"region":"Oceania"},
+  {"name":"Brazil","aliases":["Brazil","Brazilian","Brasília","Brasilia"],"lat":-14.2,"lng":-51.9,"region":"South America"},
+  {"name":"Mexico","aliases":["Mexico","Mexican"],"lat":23.6,"lng":-102.6,"region":"North America"},
+  {"name":"Canada","aliases":["Canada","Canadian","Ottawa"],"lat":56.1,"lng":-106.3,"region":"North America"},
+  {"name":"Argentina","aliases":["Argentina","Argentine","Buenos Aires"],"lat":-38.4,"lng":-63.6,"region":"South America"},
+  {"name":"South Africa","aliases":["South Africa","South African","Johannesburg"],"lat":-30.6,"lng":22.9,"region":"Africa"},
+  {"name":"Kenya","aliases":["Kenya","Kenyan","Nairobi"],"lat":0.1,"lng":37.9,"region":"Africa"},
+  {"name":"Nigeria","aliases":["Nigeria","Nigerian","Abuja"],"lat":9.1,"lng":8.7,"region":"Africa"},
+  {"name":"Egypt","aliases":["Egypt","Egyptian","Cairo"],"lat":26.8,"lng":30.8,"region":"Africa"},
+  {"name":"Saudi Arabia","aliases":["Saudi Arabia","Saudi","Riyadh"],"lat":23.9,"lng":45.1,"region":"Middle East"},
+  {"name":"Israel","aliases":["Israel","Israeli","Jerusalem"],"lat":31.1,"lng":34.8,"region":"Middle East"},
+  {"name":"Indonesia","aliases":["Indonesia","Indonesian","Jakarta"],"lat":-0.8,"lng":113.9,"region":"Asia"}
+]
