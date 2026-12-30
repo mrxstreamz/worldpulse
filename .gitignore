@@ -7,3 +7,5 @@ dist/
 *.log
 coverage/
 work-data/
+models/
+local-ai-tmp/

@@ -1,6 +1,6 @@
 # WorldPulse
 
-WorldPulse is a personal daily world-news briefing. It collects RSS headlines, groups similar reports, optionally uses an OpenAI model to summarize them, and publishes an interactive 3D Earth dashboard. A GitHub Actions workflow can publish the dashboard and send the briefing to your Telegram chat each morning.
+WorldPulse is a personal daily world-news briefing. It collects RSS headlines, groups similar reports, summarizes them with a local language model when available, and publishes an interactive 3D Earth dashboard. A GitHub Actions workflow can publish the dashboard and send the briefing to your Telegram chat each morning.
 
 The included edition contains **fictional sample data** for exploring the interface. Generating an edition replaces it with real headlines.
 
@@ -18,7 +18,7 @@ The map uses country-level coordinates from a local lookup. A headline can menti
 
 1. Python fetches the configured RSS feeds and keeps articles from the last 30 hours.
 2. It removes duplicate URLs, groups similar headlines, and selects up to ten stories across topics.
-3. If an OpenAI API key is configured, the model selects and edits up to ten stories from a shortlist of 25 candidates using the supplied feed text. Otherwise the pipeline uses the original headlines and descriptions. An API error also falls back to headlines.
+3. The local Qwen model summarizes the ten highest-ranked stories when available. An optional OpenAI API key takes precedence and lets the model select and edit up to ten stories from 25 candidates. If neither model is available, or a model fails, the pipeline uses feed headlines and descriptions.
 4. The pipeline writes a latest edition, a dated archive, and an index for the dashboard. It records selected article IDs in a local state file.
 5. React and Three.js render the static dashboard. GitHub Pages hosts the built site.
 6. The workflow sends the edition to Telegram after a successful deployment and records delivery status.
@@ -62,13 +62,26 @@ On macOS or Linux, use .venv/bin/python in place of the Windows interpreter path
 
 Generation uses the current UTC date. Running it again on the same UTC date reuses the existing edition so an ordinary retry does not replace the briefing. To regenerate intentionally, first preserve any edition you want to keep, then adjust the corresponding latest edition, archive and state entries. Normal daily operation does not require this.
 
-## Optional AI summaries
+## Local AI summaries
+
+The GitHub workflow installs the CPU runtime and downloads a pinned, approximately 285 MB DistilBART news summarization model from Hugging Face. It caches the model for later runs. This requires no paid API key. The model helps rank sentences from each feed description, and the published summary retains the original sentence wording. Model downloads or runtime installation can fail, in which case the pipeline falls back to feed descriptions. Review summaries against their linked sources.
+
+For local use, install the optional runtime and download the model from the project folder.
+
+~~~powershell
+npm.cmd ci --prefix ai --no-audit --no-fund
+.\.venv\Scripts\python.exe local_ai.py
+~~~
+
+The model is stored under `models/` and is excluded from Git. Node.js 22 and Python 3.11 are recommended. Generation reuses an existing edition for the same UTC date.
+
+## Optional OpenAI summaries
 
 Set the environment variable OPENAI_API_KEY before running generate. Optionally set OPENAI_MODEL to a compatible chat-completions model. The default is gpt-4o-mini. API usage can incur charges. Check the provider's current pricing and account limits before enabling it.
 
 The model receives headlines and short feed descriptions. The application retains source links from the collected records. AI output is validated for expected story IDs and categories, but factual accuracy still needs human judgment.
 
-Without a key, WorldPulse remains functional in headline mode.
+Without a key, WorldPulse uses the local model when available and otherwise remains functional in headline mode.
 
 ## Set up Telegram
 

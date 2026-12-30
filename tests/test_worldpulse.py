@@ -63,6 +63,25 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(mode, "headlines")
         self.assertEqual(stories[0]["headline"], "India trade update")
 
+    def test_local_ai_is_used_without_an_api_key(self):
+        article = wp.normalize_entry({"title": "India trade update", "link": "https://example.org/a"}, FEED, NOW)
+        def edit(stories):
+            stories[0]["summary"] = "A local summary of the report."
+            return 1
+        with patch.dict("os.environ", {"OPENAI_API_KEY": ""}), \
+             patch("local_ai.model_available", return_value=True), patch("local_ai.summarize_stories", side_effect=edit):
+            stories, mode = wp.summarize([[article]], [])
+        self.assertEqual(mode, "ai")
+        self.assertEqual(stories[0]["summary"], "A local summary of the report.")
+
+    def test_local_summary_keeps_source_wording(self):
+        import local_ai
+        source = "The storm reached California. Officials warned of flooding. Schools closed on Monday."
+        result = local_ai.select_source_sentences(source, "Officials warned of flooding in 2040. Schools closed.")
+        self.assertIn("Officials warned of flooding.", result)
+        self.assertNotIn("2040", result)
+        self.assertTrue(all(sentence in source for sentence in result.split(". ")))
+
     def test_ai_selects_only_known_candidates(self):
         articles = [wp.normalize_entry({"title": f"Report {i}", "link": f"https://example.org/{i}",
                     "summary": "A report."}, FEED, NOW) for i in range(12)]

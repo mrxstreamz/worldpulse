@@ -204,7 +204,17 @@ def rank_groups(groups, limit=25):
 def summarize(groups, places):
     stories = [fallback_story(g, places) for g in groups]
     key = os.getenv("OPENAI_API_KEY", "")
-    if not key or not stories:
+    if not stories:
+        return stories[:10], "headlines"
+    if not key:
+        try:
+            import local_ai
+            if local_ai.model_available():
+                selected = stories[:10]
+                if local_ai.summarize_stories(selected):
+                    return selected, "ai"
+        except (ImportError, OSError, ValueError, RuntimeError) as exc:
+            LOG.warning("Local AI unavailable (%s); using feed descriptions", type(exc).__name__)
         return stories[:10], "headlines"
     payload = [{"id": s["id"], "category": s["category"],
                 "articles": [{"title": a["title"], "description": a["description"]}

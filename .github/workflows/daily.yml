@@ -8,6 +8,8 @@ on:
     paths:
       - '.github/workflows/daily.yml'
       - 'worldpulse.py'
+      - 'local_ai.py'
+      - 'ai/**'
       - 'tests/**'
       - 'config/**'
       - 'dashboard/src/**'
@@ -20,7 +22,7 @@ concurrency:
 
 jobs:
   build:
-    runs-on: ubuntu-slim
+    runs-on: ubuntu-22.04
     permissions:
       contents: write
       pages: read
@@ -40,6 +42,23 @@ jobs:
         run: python -m pip install -r requirements.txt
       - name: Test pipeline
         run: python -m unittest discover -s tests -v
+      - name: Install local AI runtime
+        id: local_runtime
+        continue-on-error: true
+        env:
+          ONNXRUNTIME_NODE_INSTALL_CUDA: skip
+        run: npm ci --prefix ai --no-audit --no-fund
+      - name: Cache local model
+        if: steps.local_runtime.outcome == 'success'
+        continue-on-error: true
+        uses: actions/cache@v4
+        with:
+          path: models/distilbart
+          key: worldpulse-distilbart-6b476295
+      - name: Download local model
+        if: steps.local_runtime.outcome == 'success'
+        continue-on-error: true
+        run: python local_ai.py
       - name: Generate edition
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
