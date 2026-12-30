@@ -1,17 +1,129 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T08:00:00Z",
+  "generated_at": "2026-12-30T18:34:24.240972+00:00",
   "mode": "headlines",
-  "demo": true,
+  "demo": false,
   "feed_failures": [],
   "feeds_total": 9,
   "stories": [
     {
-      "id": "sample-1",
-      "headline": "Regional leaders meet to discuss new trade corridors",
-      "summary": "A regional meeting explores proposals for faster cross-border trade. Delegates are expected to share a joint statement after the talks.",
+      "id": "34f7da23cb623935",
+      "headline": "We studied the passwords everyone picks. Here's what we'd pick instead",
+      "summary": "Read the original report for details.",
+      "category": "technology",
+      "published_at": "2026-12-30T18:16:55+00:00",
+      "locations": [],
+      "sources": [
+        {
+          "id": "34f7da23cb623935",
+          "source": "Hacker News",
+          "url": "https://totemkeys.com/password-patterns/",
+          "title": "We studied the passwords everyone picks. Here's what we'd pick instead"
+        }
+      ]
+    },
+    {
+      "id": "f07a8e33ca9e605f",
+      "headline": "California reels from another winter storm as New Year's parade faces uncertainty",
+      "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+      "category": "science",
+      "published_at": "2026-12-30T18:09:22+00:00",
+      "locations": [],
+      "sources": [
+        {
+          "id": "f07a8e33ca9e605f",
+          "source": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+          "title": "California reels from another winter storm as New Year's parade faces uncertainty"
+        }
+      ]
+    },
+    {
+      "id": "0ff38052c510a717",
+      "headline": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
       "category": "world",
-      "published_at": "2026-12-30T01:00:00Z",
+      "published_at": "2026-12-30T18:02:06+00:00",
+      "locations": [],
+      "sources": [
+        {
+          "id": "0ff38052c510a717",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+          "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement"
+        }
+      ]
+    },
+    {
+      "id": "988e54263f8329d1",
+      "headline": "Young people have 'important part' in politics",
+      "summary": "Young politicians across the Channel Islands say they want to bring a younger voice into politics.",
+      "category": "finance",
+      "published_at": "2026-12-30T06:38:21+00:00",
+      "locations": [],
+      "sources": [
+        {
+          "id": "988e54263f8329d1",
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko?at_medium=RSS&at_campaign=rss",
+          "title": "Young people have 'important part' in politics"
+        }
+      ]
+    },
+    {
+      "id": "5955be6baf0e3670",
+      "headline": "All Oru woodburning stove monitors recalled",
+      "summary": "Read the original report for details.",
+      "category": "technology",
+      "published_at": "2026-12-30T18:06:46+00:00",
+      "locations": [],
+      "sources": [
+        {
+          "id": "5955be6baf0e3670",
+          "source": "Hacker News",
+          "url": "https://www.getoru.com/recall",
+          "title": "All Oru woodburning stove monitors recalled"
+        }
+      ]
+    },
+    {
+      "id": "c94bac1ba151f825",
+      "headline": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+      "category": "world",
+      "published_at": "2026-12-30T17:50:01+00:00",
+      "locations": [],
+      "sources": [
+        {
+          "id": "c94bac1ba151f825",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+          "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee"
+        }
+      ]
+    },
+    {
+      "id": "dafe3c7263f0a862",
+      "headline": "Butterfly numbers booming in an 'unlikely spot'",
+      "summary": "Butterfly numbers are up 60% in an area monitored by volunteers since 1976.",
+      "category": "science",
+      "published_at": "2026-12-30T14:14:11+00:00",
+      "locations": [],
+      "sources": [
+        {
+          "id": "dafe3c7263f0a862",
+          "source": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o?at_medium=RSS&at_campaign=rss",
+          "title": "Butterfly numbers booming in an 'unlikely spot'"
+        }
+      ]
+    },
+    {
+      "id": "8d33de1e93dd8e5d",
+      "headline": "India's biggest corporate feuds that went public in 2026",
+      "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+      "category": "finance",
+      "published_at": "2026-12-30T01:40:10+00:00",
       "locations": [
         {
           "name": "India",
@@ -22,171 +134,49 @@
       ],
       "sources": [
         {
-          "id": "sample-source-1",
-          "source": "Sample Wire",
-          "url": "https://example.org/worldpulse/sample-1",
-          "title": "Regional leaders meet to discuss new trade corridors"
+          "id": "8d33de1e93dd8e5d",
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+          "title": "India's biggest corporate feuds that went public in 2026"
         }
       ]
     },
     {
-      "id": "sample-2",
-      "headline": "Research teams unveil a new robotics collaboration",
-      "summary": "Universities and industry partners announce a joint robotics research program. The project will focus on practical applications in manufacturing.",
+      "id": "0454ada1f75e0e90",
+      "headline": "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
+      "summary": "Read the original report for details.",
       "category": "technology",
-      "published_at": "2026-12-30T02:00:00Z",
-      "locations": [
-        {
-          "name": "Japan",
-          "lat": 36.2,
-          "lng": 138.3,
-          "region": "Asia"
-        }
-      ],
+      "published_at": "2026-12-30T17:52:33+00:00",
+      "locations": [],
       "sources": [
         {
-          "id": "sample-source-2",
-          "source": "Sample Wire",
-          "url": "https://example.org/worldpulse/sample-2",
-          "title": "Research teams unveil a new robotics collaboration"
+          "id": "0454ada1f75e0e90",
+          "source": "Hacker News",
+          "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+          "title": "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave"
         }
       ]
     },
     {
-      "id": "sample-3",
-      "headline": "Cities outline plans for urban climate resilience",
-      "summary": "A group of cities presents proposals for flood prevention and greener public spaces. The plans are awaiting local funding decisions.",
-      "category": "climate",
-      "published_at": "2026-12-30T03:00:00Z",
-      "locations": [
-        {
-          "name": "Brazil",
-          "lat": -14.2,
-          "lng": -51.9,
-          "region": "South America"
-        }
-      ],
-      "sources": [
-        {
-          "id": "sample-source-3",
-          "source": "Sample Wire",
-          "url": "https://example.org/worldpulse/sample-3",
-          "title": "Cities outline plans for urban climate resilience"
-        }
-      ]
-    },
-    {
-      "id": "sample-4",
-      "headline": "New financing initiative targets small businesses",
-      "summary": "A proposed lending program would help small firms access working capital. Organizers are discussing eligibility and rollout details.",
-      "category": "finance",
-      "published_at": "2026-12-30T04:00:00Z",
-      "locations": [
-        {
-          "name": "Kenya",
-          "lat": 0.1,
-          "lng": 37.9,
-          "region": "Africa"
-        }
-      ],
-      "sources": [
-        {
-          "id": "sample-source-4",
-          "source": "Sample Wire",
-          "url": "https://example.org/worldpulse/sample-4",
-          "title": "New financing initiative targets small businesses"
-        }
-      ]
-    },
-    {
-      "id": "sample-5",
-      "headline": "Observatories share results from a sky survey",
-      "summary": "Researchers release preliminary findings from a joint astronomical survey. Further analysis is planned to confirm the results.",
-      "category": "science",
-      "published_at": "2026-12-30T05:00:00Z",
-      "locations": [
-        {
-          "name": "France",
-          "lat": 46.6,
-          "lng": 2.2,
-          "region": "Europe"
-        }
-      ],
-      "sources": [
-        {
-          "id": "sample-source-5",
-          "source": "Sample Wire",
-          "url": "https://example.org/worldpulse/sample-5",
-          "title": "Observatories share results from a sky survey"
-        }
-      ]
-    },
-    {
-      "id": "sample-6",
-      "headline": "New computing program focuses on efficient AI",
-      "summary": "A research consortium announces work on more energy-efficient computing. Early results are expected in a later research update.",
-      "category": "technology",
-      "published_at": "2026-12-30T06:00:00Z",
-      "locations": [
-        {
-          "name": "United States",
-          "lat": 39.8,
-          "lng": -98.6,
-          "region": "North America"
-        }
-      ],
-      "sources": [
-        {
-          "id": "sample-source-6",
-          "source": "Sample Wire",
-          "url": "https://example.org/worldpulse/sample-6",
-          "title": "New computing program focuses on efficient AI"
-        }
-      ]
-    },
-    {
-      "id": "sample-7",
-      "headline": "Pacific partners discuss regional cooperation",
-      "summary": "Delegations review plans for regional education and infrastructure projects. The next meeting will focus on implementation.",
+      "id": "e9bc3d9cf9163b30",
+      "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
       "category": "world",
-      "published_at": "2026-12-30T07:00:00Z",
+      "published_at": "2026-12-30T17:46:28+00:00",
       "locations": [
         {
-          "name": "Australia",
-          "lat": -25.3,
-          "lng": 133.8,
-          "region": "Oceania"
-        }
-      ],
-      "sources": [
-        {
-          "id": "sample-source-7",
-          "source": "Sample Wire",
-          "url": "https://example.org/worldpulse/sample-7",
-          "title": "Pacific partners discuss regional cooperation"
-        }
-      ]
-    },
-    {
-      "id": "sample-8",
-      "headline": "Public health teams publish a prevention study",
-      "summary": "A research team shares findings from a preventive health study. The authors call for further work before drawing broader conclusions.",
-      "category": "health",
-      "published_at": "2026-12-30T08:00:00Z",
-      "locations": [
-        {
-          "name": "United Kingdom",
-          "lat": 55.4,
-          "lng": -3.4,
+          "name": "Ukraine",
+          "lat": 49,
+          "lng": 31.4,
           "region": "Europe"
         }
       ],
       "sources": [
         {
-          "id": "sample-source-8",
-          "source": "Sample Wire",
-          "url": "https://example.org/worldpulse/sample-8",
-          "title": "Public health teams publish a prevention study"
+          "id": "e9bc3d9cf9163b30",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+          "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire"
         }
       ]
     }
