@@ -1,182 +1,168 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T18:34:24.240972+00:00",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T09:37:55.517118+00:00",
   "mode": "ai",
   "demo": false,
   "feed_failures": [],
   "feeds_total": 9,
   "stories": [
     {
-      "id": "34f7da23cb623935",
-      "headline": "We studied the passwords everyone picks. Here's what we'd pick instead",
-      "summary": "Read the original report for details.",
-      "category": "technology",
-      "published_at": "2026-12-30T18:16:55+00:00",
-      "locations": [],
-      "sources": [
-        {
-          "id": "34f7da23cb623935",
-          "source": "Hacker News",
-          "url": "https://totemkeys.com/password-patterns/",
-          "title": "We studied the passwords everyone picks. Here's what we'd pick instead"
-        }
-      ]
-    },
-    {
-      "id": "f07a8e33ca9e605f",
-      "headline": "California reels from another winter storm as New Year's parade faces uncertainty",
-      "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
-      "category": "science",
-      "published_at": "2026-12-30T18:09:22+00:00",
-      "locations": [],
-      "sources": [
-        {
-          "id": "f07a8e33ca9e605f",
-          "source": "BBC Science",
-          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-          "title": "California reels from another winter storm as New Year's parade faces uncertainty"
-        }
-      ]
-    },
-    {
-      "id": "0ff38052c510a717",
-      "headline": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "id": "ada96f44d1c571ea",
+      "headline": "Dozens feared dead after avalanche buries Kashmir village",
+      "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
       "category": "world",
-      "published_at": "2026-12-30T18:02:06+00:00",
+      "published_at": "2026-12-31T09:34:08+00:00",
       "locations": [],
       "sources": [
         {
-          "id": "0ff38052c510a717",
+          "id": "ada96f44d1c571ea",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-          "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement"
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+          "title": "Dozens feared dead after avalanche buries Kashmir village"
         }
       ]
     },
     {
-      "id": "988e54263f8329d1",
-      "headline": "Young people have 'important part' in politics",
-      "summary": "Young politicians across the Channel Islands say they want to bring a younger voice into politics.",
+      "id": "b2b321e149bd31de",
+      "headline": "Household energy bills forecast to fall in spring - but by just 1%",
+      "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
       "category": "finance",
-      "published_at": "2026-12-30T06:38:21+00:00",
+      "published_at": "2026-12-31T09:21:59+00:00",
       "locations": [],
       "sources": [
         {
-          "id": "988e54263f8329d1",
+          "id": "b2b321e149bd31de",
           "source": "BBC Business",
-          "url": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko?at_medium=RSS&at_campaign=rss",
-          "title": "Young people have 'important part' in politics"
+          "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+          "title": "Household energy bills forecast to fall in spring - but by just 1%"
         }
       ]
     },
     {
-      "id": "5955be6baf0e3670",
-      "headline": "All Oru woodburning stove monitors recalled",
+      "id": "b0bb0fa2731918e9",
+      "headline": "Where to find me (fasterthanlime leaves the Rust community)",
       "summary": "Read the original report for details.",
       "category": "technology",
-      "published_at": "2026-12-30T18:06:46+00:00",
+      "published_at": "2026-12-31T08:18:06+00:00",
       "locations": [],
       "sources": [
         {
-          "id": "5955be6baf0e3670",
+          "id": "b0bb0fa2731918e9",
           "source": "Hacker News",
-          "url": "https://www.getoru.com/recall",
-          "title": "All Oru woodburning stove monitors recalled"
+          "url": "https://fasterthanli.me/articles/where-to-find-me-2027",
+          "title": "Where to find me (fasterthanlime leaves the Rust community)"
         }
       ]
     },
     {
-      "id": "c94bac1ba151f825",
-      "headline": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-      "category": "world",
-      "published_at": "2026-12-30T17:50:01+00:00",
-      "locations": [],
-      "sources": [
-        {
-          "id": "c94bac1ba151f825",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-          "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee"
-        }
-      ]
-    },
-    {
-      "id": "dafe3c7263f0a862",
-      "headline": "Butterfly numbers booming in an 'unlikely spot'",
-      "summary": "Butterfly numbers are up 60% in an area monitored by volunteers since 1976.",
+      "id": "c78c912be601f971",
+      "headline": "Record rainfall and summer heatwaves, NI's weather in 2026",
+      "summary": "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland.",
       "category": "science",
-      "published_at": "2026-12-30T14:14:11+00:00",
+      "published_at": "2026-12-31T06:52:41+00:00",
       "locations": [],
       "sources": [
         {
-          "id": "dafe3c7263f0a862",
+          "id": "c78c912be601f971",
           "source": "BBC Science",
-          "url": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o?at_medium=RSS&at_campaign=rss",
-          "title": "Butterfly numbers booming in an 'unlikely spot'"
+          "url": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss",
+          "title": "Record rainfall and summer heatwaves, NI's weather in 2026"
         }
       ]
     },
     {
-      "id": "8d33de1e93dd8e5d",
-      "headline": "India's biggest corporate feuds that went public in 2026",
-      "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
-      "category": "finance",
-      "published_at": "2026-12-30T01:40:10+00:00",
-      "locations": [
-        {
-          "name": "India",
-          "lat": 22.9,
-          "lng": 79.6,
-          "region": "Asia"
-        }
-      ],
+      "id": "5fa8cb601cf22ce0",
+      "headline": "Cuban opposition figures arrested as President Miguel Diaz-Canel urges resistance to Washington",
+      "summary": "After the US airstrikes on a Havana military base on December 28, the arrest of dissidents has sparked concerns among human rights organizations of an intensifying crackdown.",
+      "category": "world",
+      "published_at": "2026-12-31T09:23:51+00:00",
+      "locations": [],
       "sources": [
         {
-          "id": "8d33de1e93dd8e5d",
-          "source": "BBC Business",
-          "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
-          "title": "India's biggest corporate feuds that went public in 2026"
+          "id": "5fa8cb601cf22ce0",
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/31/cuban-opposition-figures-arrested-as-president-miguel-diaz-canel-urges-resistance-to-washington_6816826_4.html",
+          "title": "Cuban opposition figures arrested as President Miguel Diaz-Canel urges resistance to Washington"
         }
       ]
     },
     {
-      "id": "0454ada1f75e0e90",
-      "headline": "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
+      "id": "4e639be27f944fb5",
+      "headline": "Bet365 boss gets £276m payout but profits fall",
+      "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
+      "category": "finance",
+      "published_at": "2026-12-31T08:11:04+00:00",
+      "locations": [],
+      "sources": [
+        {
+          "id": "4e639be27f944fb5",
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+          "title": "Bet365 boss gets £276m payout but profits fall"
+        }
+      ]
+    },
+    {
+      "id": "df776ae752ff0ccc",
+      "headline": "California outlaws free AI tools that won't tag your pictures",
       "summary": "Read the original report for details.",
       "category": "technology",
-      "published_at": "2026-12-30T17:52:33+00:00",
+      "published_at": "2026-12-31T08:00:01+00:00",
       "locations": [],
       "sources": [
         {
-          "id": "0454ada1f75e0e90",
+          "id": "df776ae752ff0ccc",
           "source": "Hacker News",
-          "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
-          "title": "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave"
+          "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+          "title": "California outlaws free AI tools that won't tag your pictures"
         }
       ]
     },
     {
-      "id": "e9bc3d9cf9163b30",
-      "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-      "category": "world",
-      "published_at": "2026-12-30T17:46:28+00:00",
-      "locations": [
-        {
-          "name": "Ukraine",
-          "lat": 49,
-          "lng": 31.4,
-          "region": "Europe"
-        }
-      ],
+      "id": "ed76e7b805b7f517",
+      "headline": "Astronaut wants to inspire more girls into space",
+      "summary": "Dr Rosemary Coogan, who was raised in Brighton, is set for a space mission by 2030.",
+      "category": "science",
+      "published_at": "2026-12-31T06:14:43+00:00",
+      "locations": [],
       "sources": [
         {
-          "id": "e9bc3d9cf9163b30",
+          "id": "ed76e7b805b7f517",
+          "source": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo?at_medium=RSS&at_campaign=rss",
+          "title": "Astronaut wants to inspire more girls into space"
+        }
+      ]
+    },
+    {
+      "id": "3461cff3f5e5c450",
+      "headline": "Cubans tell BBC in Havana they want want lives to improve but question whether US strikes will help",
+      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "category": "world",
+      "published_at": "2026-12-31T08:35:33+00:00",
+      "locations": [],
+      "sources": [
+        {
+          "id": "3461cff3f5e5c450",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-          "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire"
+          "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+          "title": "Cubans tell BBC in Havana they want want lives to improve but question whether US strikes will help"
+        }
+      ]
+    },
+    {
+      "id": "26bb78549778bb84",
+      "headline": "The Global Impact of El Niño, as Shown in NASA Imagery",
+      "summary": "Read the original report for details.",
+      "category": "technology",
+      "published_at": "2026-12-31T07:40:04+00:00",
+      "locations": [],
+      "sources": [
+        {
+          "id": "26bb78549778bb84",
+          "source": "Hacker News",
+          "url": "https://e360.yale.edu/digest/nasa-satellite-images-2026",
+          "title": "The Global Impact of El Niño, as Shown in NASA Imagery"
         }
       ]
     }
