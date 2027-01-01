@@ -1,0 +1,177 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T09:57:08.436445+00:00",
+  "mode": "ai",
+  "demo": false,
+  "feed_failures": [],
+  "feeds_total": 9,
+  "stories": [
+    {
+      "id": "21a1d32bc0131427",
+      "headline": "Raul Castro says Cuba can 'overcome all obstacles' in first message since US strike",
+      "summary": "US President Donald Trump kept up pressure on the Castro family, saying they would have to leave the island, after ordering strikes on Havana earlier in the week.",
+      "category": "world",
+      "published_at": "2027-01-01T09:37:56+00:00",
+      "locations": [],
+      "sources": [
+        {
+          "id": "21a1d32bc0131427",
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/en/international/article/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-message-since-us-strike_6816861_4.html",
+          "title": "Raul Castro says Cuba can 'overcome all obstacles' in first message since US strike"
+        }
+      ]
+    },
+    {
+      "id": "cf38c42d9f596266",
+      "headline": "Energy bills rise for millions as higher prices kick in",
+      "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+      "category": "finance",
+      "published_at": "2027-01-01T09:24:42+00:00",
+      "locations": [],
+      "sources": [
+        {
+          "id": "cf38c42d9f596266",
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+          "title": "Energy bills rise for millions as higher prices kick in"
+        }
+      ]
+    },
+    {
+      "id": "fea5adb0b3b4c43b",
+      "headline": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+      "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+      "category": "science",
+      "published_at": "2027-01-01T09:03:55+00:00",
+      "locations": [
+        {
+          "name": "United Kingdom",
+          "lat": 55.4,
+          "lng": -3.4,
+          "region": "Europe"
+        }
+      ],
+      "sources": [
+        {
+          "id": "fea5adb0b3b4c43b",
+          "source": "BBC Science",
+          "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+          "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK"
+        }
+      ]
+    },
+    {
+      "id": "f6274a23970aacb4",
+      "headline": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "summary": "Read the original report for details.",
+      "category": "technology",
+      "published_at": "2027-01-01T08:13:18+00:00",
+      "locations": [],
+      "sources": [
+        {
+          "id": "f6274a23970aacb4",
+          "source": "Hacker News",
+          "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+          "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts"
+        }
+      ]
+    },
+    {
+      "id": "ea4a6f618532f789",
+      "headline": "Energy bills are soaring - here are four things you can do",
+      "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+      "category": "finance",
+      "published_at": "2027-01-01T09:15:44+00:00",
+      "locations": [],
+      "sources": [
+        {
+          "id": "ea4a6f618532f789",
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+          "title": "Energy bills are soaring - here are four things you can do"
+        }
+      ]
+    },
+    {
+      "id": "a120b56c68a87c29",
+      "headline": "EU ban on Russian gas imports comes into effect",
+      "summary": "The EU has taken steps to reduce its dependence on Russian gas since Russia invaded Ukraine in February 2022. While the ban came into force on midnight on Thursday, Russian LNG will still be allowed to enter the EU by pipeline in 2027.",
+      "category": "world",
+      "published_at": "2027-01-01T08:52:07+00:00",
+      "locations": [],
+      "sources": [
+        {
+          "id": "a120b56c68a87c29",
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/en/international/article/2027/01/01/eu-ban-on-russian-gas-imports-comes-into-effect_6816856_4.html",
+          "title": "EU ban on Russian gas imports comes into effect"
+        }
+      ]
+    },
+    {
+      "id": "174385392d9621a8",
+      "headline": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+      "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+      "category": "science",
+      "published_at": "2027-01-01T07:50:49+00:00",
+      "locations": [],
+      "sources": [
+        {
+          "id": "174385392d9621a8",
+          "source": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village"
+        }
+      ]
+    },
+    {
+      "id": "845a16820c0914c7",
+      "headline": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "summary": "Read the original report for details.",
+      "category": "technology",
+      "published_at": "2027-01-01T07:21:10+00:00",
+      "locations": [],
+      "sources": [
+        {
+          "id": "845a16820c0914c7",
+          "source": "Hacker News",
+          "url": "https://github.com/openai/codex/issues/71902",
+          "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled"
+        }
+      ]
+    },
+    {
+      "id": "c7355635153ae2e0",
+      "headline": "It's now easier to end a subscription - here's how to do it",
+      "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+      "category": "finance",
+      "published_at": "2027-01-01T08:59:50+00:00",
+      "locations": [],
+      "sources": [
+        {
+          "id": "c7355635153ae2e0",
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+          "title": "It's now easier to end a subscription - here's how to do it"
+        }
+      ]
+    },
+    {
+      "id": "e683747af9ea2d33",
+      "headline": "Trump says US working to get stranded Americans out of Cuba",
+      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "category": "world",
+      "published_at": "2027-01-01T07:43:07+00:00",
+      "locations": [],
+      "sources": [
+        {
+          "id": "e683747af9ea2d33",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+          "title": "Trump says US working to get stranded Americans out of Cuba"
+        }
+      ]
+    }
+  ]
+}

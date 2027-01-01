@@ -1,168 +1,175 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T09:37:55.517118+00:00",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T09:57:08.436445+00:00",
   "mode": "ai",
   "demo": false,
   "feed_failures": [],
   "feeds_total": 9,
   "stories": [
     {
-      "id": "ada96f44d1c571ea",
-      "headline": "Dozens feared dead after avalanche buries Kashmir village",
-      "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
+      "id": "21a1d32bc0131427",
+      "headline": "Raul Castro says Cuba can 'overcome all obstacles' in first message since US strike",
+      "summary": "US President Donald Trump kept up pressure on the Castro family, saying they would have to leave the island, after ordering strikes on Havana earlier in the week.",
       "category": "world",
-      "published_at": "2026-12-31T09:34:08+00:00",
+      "published_at": "2027-01-01T09:37:56+00:00",
       "locations": [],
       "sources": [
         {
-          "id": "ada96f44d1c571ea",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-          "title": "Dozens feared dead after avalanche buries Kashmir village"
-        }
-      ]
-    },
-    {
-      "id": "b2b321e149bd31de",
-      "headline": "Household energy bills forecast to fall in spring - but by just 1%",
-      "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-      "category": "finance",
-      "published_at": "2026-12-31T09:21:59+00:00",
-      "locations": [],
-      "sources": [
-        {
-          "id": "b2b321e149bd31de",
-          "source": "BBC Business",
-          "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-          "title": "Household energy bills forecast to fall in spring - but by just 1%"
-        }
-      ]
-    },
-    {
-      "id": "b0bb0fa2731918e9",
-      "headline": "Where to find me (fasterthanlime leaves the Rust community)",
-      "summary": "Read the original report for details.",
-      "category": "technology",
-      "published_at": "2026-12-31T08:18:06+00:00",
-      "locations": [],
-      "sources": [
-        {
-          "id": "b0bb0fa2731918e9",
-          "source": "Hacker News",
-          "url": "https://fasterthanli.me/articles/where-to-find-me-2027",
-          "title": "Where to find me (fasterthanlime leaves the Rust community)"
-        }
-      ]
-    },
-    {
-      "id": "c78c912be601f971",
-      "headline": "Record rainfall and summer heatwaves, NI's weather in 2026",
-      "summary": "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland.",
-      "category": "science",
-      "published_at": "2026-12-31T06:52:41+00:00",
-      "locations": [],
-      "sources": [
-        {
-          "id": "c78c912be601f971",
-          "source": "BBC Science",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss",
-          "title": "Record rainfall and summer heatwaves, NI's weather in 2026"
-        }
-      ]
-    },
-    {
-      "id": "5fa8cb601cf22ce0",
-      "headline": "Cuban opposition figures arrested as President Miguel Diaz-Canel urges resistance to Washington",
-      "summary": "After the US airstrikes on a Havana military base on December 28, the arrest of dissidents has sparked concerns among human rights organizations of an intensifying crackdown.",
-      "category": "world",
-      "published_at": "2026-12-31T09:23:51+00:00",
-      "locations": [],
-      "sources": [
-        {
-          "id": "5fa8cb601cf22ce0",
+          "id": "21a1d32bc0131427",
           "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/31/cuban-opposition-figures-arrested-as-president-miguel-diaz-canel-urges-resistance-to-washington_6816826_4.html",
-          "title": "Cuban opposition figures arrested as President Miguel Diaz-Canel urges resistance to Washington"
+          "url": "https://www.lemonde.fr/en/international/article/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-message-since-us-strike_6816861_4.html",
+          "title": "Raul Castro says Cuba can 'overcome all obstacles' in first message since US strike"
         }
       ]
     },
     {
-      "id": "4e639be27f944fb5",
-      "headline": "Bet365 boss gets £276m payout but profits fall",
-      "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
+      "id": "cf38c42d9f596266",
+      "headline": "Energy bills rise for millions as higher prices kick in",
+      "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
       "category": "finance",
-      "published_at": "2026-12-31T08:11:04+00:00",
+      "published_at": "2027-01-01T09:24:42+00:00",
       "locations": [],
       "sources": [
         {
-          "id": "4e639be27f944fb5",
+          "id": "cf38c42d9f596266",
           "source": "BBC Business",
-          "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
-          "title": "Bet365 boss gets £276m payout but profits fall"
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+          "title": "Energy bills rise for millions as higher prices kick in"
         }
       ]
     },
     {
-      "id": "df776ae752ff0ccc",
-      "headline": "California outlaws free AI tools that won't tag your pictures",
-      "summary": "Read the original report for details.",
-      "category": "technology",
-      "published_at": "2026-12-31T08:00:01+00:00",
-      "locations": [],
-      "sources": [
-        {
-          "id": "df776ae752ff0ccc",
-          "source": "Hacker News",
-          "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-          "title": "California outlaws free AI tools that won't tag your pictures"
-        }
-      ]
-    },
-    {
-      "id": "ed76e7b805b7f517",
-      "headline": "Astronaut wants to inspire more girls into space",
-      "summary": "Dr Rosemary Coogan, who was raised in Brighton, is set for a space mission by 2030.",
+      "id": "fea5adb0b3b4c43b",
+      "headline": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+      "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
       "category": "science",
-      "published_at": "2026-12-31T06:14:43+00:00",
-      "locations": [],
+      "published_at": "2027-01-01T09:03:55+00:00",
+      "locations": [
+        {
+          "name": "United Kingdom",
+          "lat": 55.4,
+          "lng": -3.4,
+          "region": "Europe"
+        }
+      ],
       "sources": [
         {
-          "id": "ed76e7b805b7f517",
+          "id": "fea5adb0b3b4c43b",
           "source": "BBC Science",
-          "url": "https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo?at_medium=RSS&at_campaign=rss",
-          "title": "Astronaut wants to inspire more girls into space"
+          "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+          "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK"
         }
       ]
     },
     {
-      "id": "3461cff3f5e5c450",
-      "headline": "Cubans tell BBC in Havana they want want lives to improve but question whether US strikes will help",
-      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-      "category": "world",
-      "published_at": "2026-12-31T08:35:33+00:00",
-      "locations": [],
-      "sources": [
-        {
-          "id": "3461cff3f5e5c450",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-          "title": "Cubans tell BBC in Havana they want want lives to improve but question whether US strikes will help"
-        }
-      ]
-    },
-    {
-      "id": "26bb78549778bb84",
-      "headline": "The Global Impact of El Niño, as Shown in NASA Imagery",
+      "id": "f6274a23970aacb4",
+      "headline": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
       "summary": "Read the original report for details.",
       "category": "technology",
-      "published_at": "2026-12-31T07:40:04+00:00",
+      "published_at": "2027-01-01T08:13:18+00:00",
       "locations": [],
       "sources": [
         {
-          "id": "26bb78549778bb84",
+          "id": "f6274a23970aacb4",
           "source": "Hacker News",
-          "url": "https://e360.yale.edu/digest/nasa-satellite-images-2026",
-          "title": "The Global Impact of El Niño, as Shown in NASA Imagery"
+          "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+          "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts"
+        }
+      ]
+    },
+    {
+      "id": "ea4a6f618532f789",
+      "headline": "Energy bills are soaring - here are four things you can do",
+      "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+      "category": "finance",
+      "published_at": "2027-01-01T09:15:44+00:00",
+      "locations": [],
+      "sources": [
+        {
+          "id": "ea4a6f618532f789",
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+          "title": "Energy bills are soaring - here are four things you can do"
+        }
+      ]
+    },
+    {
+      "id": "a120b56c68a87c29",
+      "headline": "EU ban on Russian gas imports comes into effect",
+      "summary": "The EU has taken steps to reduce its dependence on Russian gas since Russia invaded Ukraine in February 2022. While the ban came into force on midnight on Thursday, Russian LNG will still be allowed to enter the EU by pipeline in 2027.",
+      "category": "world",
+      "published_at": "2027-01-01T08:52:07+00:00",
+      "locations": [],
+      "sources": [
+        {
+          "id": "a120b56c68a87c29",
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/en/international/article/2027/01/01/eu-ban-on-russian-gas-imports-comes-into-effect_6816856_4.html",
+          "title": "EU ban on Russian gas imports comes into effect"
+        }
+      ]
+    },
+    {
+      "id": "174385392d9621a8",
+      "headline": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+      "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+      "category": "science",
+      "published_at": "2027-01-01T07:50:49+00:00",
+      "locations": [],
+      "sources": [
+        {
+          "id": "174385392d9621a8",
+          "source": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village"
+        }
+      ]
+    },
+    {
+      "id": "845a16820c0914c7",
+      "headline": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "summary": "Read the original report for details.",
+      "category": "technology",
+      "published_at": "2027-01-01T07:21:10+00:00",
+      "locations": [],
+      "sources": [
+        {
+          "id": "845a16820c0914c7",
+          "source": "Hacker News",
+          "url": "https://github.com/openai/codex/issues/71902",
+          "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled"
+        }
+      ]
+    },
+    {
+      "id": "c7355635153ae2e0",
+      "headline": "It's now easier to end a subscription - here's how to do it",
+      "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+      "category": "finance",
+      "published_at": "2027-01-01T08:59:50+00:00",
+      "locations": [],
+      "sources": [
+        {
+          "id": "c7355635153ae2e0",
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+          "title": "It's now easier to end a subscription - here's how to do it"
+        }
+      ]
+    },
+    {
+      "id": "e683747af9ea2d33",
+      "headline": "Trump says US working to get stranded Americans out of Cuba",
+      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "category": "world",
+      "published_at": "2027-01-01T07:43:07+00:00",
+      "locations": [],
+      "sources": [
+        {
+          "id": "e683747af9ea2d33",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+          "title": "Trump says US working to get stranded Americans out of Cuba"
         }
       ]
     }
