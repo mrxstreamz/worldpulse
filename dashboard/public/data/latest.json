@@ -1,49 +1,110 @@
 {
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T09:57:08.436445+00:00",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T09:22:57.630942+00:00",
   "mode": "ai",
   "demo": false,
   "feed_failures": [],
   "feeds_total": 9,
   "stories": [
     {
-      "id": "21a1d32bc0131427",
-      "headline": "Raul Castro says Cuba can 'overcome all obstacles' in first message since US strike",
-      "summary": "US President Donald Trump kept up pressure on the Castro family, saying they would have to leave the island, after ordering strikes on Havana earlier in the week.",
+      "id": "35686b5c829f6a4a",
+      "headline": "Smokejumping and other unusual career paths to new US Congress",
+      "summary": "New members to be sworn in on Sunday include a firefighter, a musician and a sticker boss.",
       "category": "world",
-      "published_at": "2027-01-01T09:37:56+00:00",
+      "published_at": "2027-01-02T08:45:58+00:00",
       "locations": [],
       "sources": [
         {
-          "id": "21a1d32bc0131427",
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/en/international/article/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-message-since-us-strike_6816861_4.html",
-          "title": "Raul Castro says Cuba can 'overcome all obstacles' in first message since US strike"
+          "id": "35686b5c829f6a4a",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o?at_medium=RSS&at_campaign=rss",
+          "title": "Smokejumping and other unusual career paths to new US Congress"
         }
       ]
     },
     {
-      "id": "cf38c42d9f596266",
-      "headline": "Energy bills rise for millions as higher prices kick in",
-      "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
-      "category": "finance",
-      "published_at": "2027-01-01T09:24:42+00:00",
+      "id": "f54d9626dd3dc6fe",
+      "headline": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "summary": "Read the original report for details.",
+      "category": "technology",
+      "published_at": "2027-01-02T08:15:53+00:00",
       "locations": [],
       "sources": [
         {
-          "id": "cf38c42d9f596266",
-          "source": "BBC Business",
-          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-          "title": "Energy bills rise for millions as higher prices kick in"
+          "id": "f54d9626dd3dc6fe",
+          "source": "Hacker News",
+          "url": "https://font.subf.dev/?v=8",
+          "title": "Maple Mono 8: open-source rounded monospace font with variable weight"
         }
       ]
     },
     {
-      "id": "fea5adb0b3b4c43b",
-      "headline": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
-      "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+      "id": "dade052841e17870",
+      "headline": "Four new year wildlife walks in Lincolnshire",
+      "summary": "From coastal marshes to woodland trails, there are plenty of opportunities to spot winter wildlife.",
       "category": "science",
-      "published_at": "2027-01-01T09:03:55+00:00",
+      "published_at": "2027-01-02T07:25:34+00:00",
+      "locations": [],
+      "sources": [
+        {
+          "id": "dade052841e17870",
+          "source": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cm36grrpd6l1o?at_medium=RSS&at_campaign=rss",
+          "title": "Four new year wildlife walks in Lincolnshire"
+        }
+      ]
+    },
+    {
+      "id": "f12545f723c3602b",
+      "headline": "Why it's getting easier to end your subscriptions",
+      "summary": "Why it's getting easier to end your subscriptions",
+      "category": "finance",
+      "published_at": "2027-01-01T06:41:47+00:00",
+      "locations": [],
+      "sources": [
+        {
+          "id": "f12545f723c3602b",
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss",
+          "title": "Why it's getting easier to end your subscriptions"
+        }
+      ]
+    },
+    {
+      "id": "94df582e23791e6f",
+      "headline": "US and Israel launch new wave of strikes on Iran",
+      "summary": "President Donald Trump said the US had launched 'a missile, aerial and drone attack, the likes of which has rarely been seen.' Tehran responded with strikes targeting Israel, as well as the United Arab Emirates, Kuwait, Bahrain, and Saudi Arabia, all of which host US bases.",
+      "category": "world",
+      "published_at": "2027-01-02T08:32:37+00:00",
+      "locations": [
+        {
+          "name": "Israel",
+          "lat": 31.1,
+          "lng": 34.8,
+          "region": "Middle East"
+        }
+      ],
+      "sources": [
+        {
+          "id": "94df582e23791e6f",
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/en/international/article/2027/01/02/us-and-israel-launch-new-wave-of-strikes-on-iran_6816905_4.html",
+          "title": "US and Israel launch new wave of strikes on Iran"
+        },
+        {
+          "id": "cc4a6e4a9c849c41",
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/en/international/article/2027/01/02/us-and-israel-launch-new-joint-strikes-against-iran_6816899_4.html",
+          "title": "US and Israel launch massive new wave of joint strikes against Iran"
+        }
+      ]
+    },
+    {
+      "id": "19b5a6ab3344eea7",
+      "headline": "Storm Eric brings snow and ice for parts of the UK",
+      "summary": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
+      "category": "science",
+      "published_at": "2027-01-02T07:05:48+00:00",
       "locations": [
         {
           "name": "United Kingdom",
@@ -54,122 +115,81 @@
       ],
       "sources": [
         {
-          "id": "fea5adb0b3b4c43b",
+          "id": "19b5a6ab3344eea7",
           "source": "BBC Science",
-          "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-          "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK"
+          "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+          "title": "Storm Eric brings snow and ice for parts of the UK"
         }
       ]
     },
     {
-      "id": "f6274a23970aacb4",
-      "headline": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "id": "c3b5545397e67f32",
+      "headline": "Blood language: More sweat and tears than proper benchmarking",
       "summary": "Read the original report for details.",
       "category": "technology",
-      "published_at": "2027-01-01T08:13:18+00:00",
+      "published_at": "2027-01-02T05:49:21+00:00",
       "locations": [],
       "sources": [
         {
-          "id": "f6274a23970aacb4",
+          "id": "c3b5545397e67f32",
           "source": "Hacker News",
-          "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
-          "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts"
+          "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+          "title": "Blood language: More sweat and tears than proper benchmarking"
         }
       ]
     },
     {
-      "id": "ea4a6f618532f789",
-      "headline": "Energy bills are soaring - here are four things you can do",
-      "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+      "id": "68f5dd9c046f5ad2",
+      "headline": "Could you be entitled to a £100 energy payment?",
+      "summary": "Up to 20 million households in England will get a £100 payment to help with their energy bills this month. Therefore many people will still feel worse off despite the payment.",
       "category": "finance",
-      "published_at": "2027-01-01T09:15:44+00:00",
+      "published_at": "2027-01-01T06:18:08+00:00",
       "locations": [],
       "sources": [
         {
-          "id": "ea4a6f618532f789",
+          "id": "68f5dd9c046f5ad2",
           "source": "BBC Business",
-          "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-          "title": "Energy bills are soaring - here are four things you can do"
+          "url": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
+          "title": "Could you be entitled to a £100 energy payment?"
         }
       ]
     },
     {
-      "id": "a120b56c68a87c29",
-      "headline": "EU ban on Russian gas imports comes into effect",
-      "summary": "The EU has taken steps to reduce its dependence on Russian gas since Russia invaded Ukraine in February 2022. While the ban came into force on midnight on Thursday, Russian LNG will still be allowed to enter the EU by pipeline in 2027.",
+      "id": "0c5681c962db15ac",
+      "headline": "What we know about US and Israel's latest strikes on Iran",
+      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
       "category": "world",
-      "published_at": "2027-01-01T08:52:07+00:00",
-      "locations": [],
-      "sources": [
+      "published_at": "2027-01-02T08:23:17+00:00",
+      "locations": [
         {
-          "id": "a120b56c68a87c29",
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/en/international/article/2027/01/01/eu-ban-on-russian-gas-imports-comes-into-effect_6816856_4.html",
-          "title": "EU ban on Russian gas imports comes into effect"
+          "name": "Israel",
+          "lat": 31.1,
+          "lng": 34.8,
+          "region": "Middle East"
         }
-      ]
-    },
-    {
-      "id": "174385392d9621a8",
-      "headline": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-      "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
-      "category": "science",
-      "published_at": "2027-01-01T07:50:49+00:00",
-      "locations": [],
+      ],
       "sources": [
         {
-          "id": "174385392d9621a8",
-          "source": "BBC Science",
-          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-          "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village"
-        }
-      ]
-    },
-    {
-      "id": "845a16820c0914c7",
-      "headline": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "summary": "Read the original report for details.",
-      "category": "technology",
-      "published_at": "2027-01-01T07:21:10+00:00",
-      "locations": [],
-      "sources": [
-        {
-          "id": "845a16820c0914c7",
-          "source": "Hacker News",
-          "url": "https://github.com/openai/codex/issues/71902",
-          "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled"
-        }
-      ]
-    },
-    {
-      "id": "c7355635153ae2e0",
-      "headline": "It's now easier to end a subscription - here's how to do it",
-      "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
-      "category": "finance",
-      "published_at": "2027-01-01T08:59:50+00:00",
-      "locations": [],
-      "sources": [
-        {
-          "id": "c7355635153ae2e0",
-          "source": "BBC Business",
-          "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
-          "title": "It's now easier to end a subscription - here's how to do it"
-        }
-      ]
-    },
-    {
-      "id": "e683747af9ea2d33",
-      "headline": "Trump says US working to get stranded Americans out of Cuba",
-      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-      "category": "world",
-      "published_at": "2027-01-01T07:43:07+00:00",
-      "locations": [],
-      "sources": [
-        {
-          "id": "e683747af9ea2d33",
+          "id": "0c5681c962db15ac",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-          "title": "Trump says US working to get stranded Americans out of Cuba"
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+          "title": "What we know about US and Israel's latest strikes on Iran"
+        }
+      ]
+    },
+    {
+      "id": "89c51589fb7cfa7e",
+      "headline": "Turbulent times for farming and environment - but what's ahead?",
+      "summary": "After enduring a testing year, some of those in the sectors set out hopes and expectations for 2027.",
+      "category": "science",
+      "published_at": "2027-01-02T06:50:25+00:00",
+      "locations": [],
+      "sources": [
+        {
+          "id": "89c51589fb7cfa7e",
+          "source": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c6d011gn00njo?at_medium=RSS&at_campaign=rss",
+          "title": "Turbulent times for farming and environment - but what's ahead?"
         }
       ]
     }
